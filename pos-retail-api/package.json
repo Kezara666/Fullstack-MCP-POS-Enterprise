@@ -37,8 +37,8 @@
     "node-thermal-printer": "^4.5.0",
     "reflect-metadata": "^0.2.0",
     "rxjs": "^7.8.1",
-    "sqlite3": "^5.1.7",
-    "typeorm": "^0.3.22"
+    "sqlite3": "^6.0.1",
+    "typeorm": "^0.3.31"
   },
   "devDependencies": {
     "@nestjs/cli": "^10.0.0",
